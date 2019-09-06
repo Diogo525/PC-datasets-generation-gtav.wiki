@@ -1,4 +1,4 @@
-After automatically generating the point cloud data, execute the batch script **_JoinAllDataIntoAFolder.bat**. 
+After automatically generating the point cloud data, execute the batch script [_JoinAllDataIntoAFolder.bat](https://github.com/Diogo525/DL-Classification-using-3D-Point-Clouds/blob/master/Data%20processing%20scripts/_JoinAllDataIntoAFolder.bat). 
 
 This executable:
 1. generates the colored point clouds (for day, night and cloudy weather) from the data inside the "LiDAR_PointCloudX" directories
