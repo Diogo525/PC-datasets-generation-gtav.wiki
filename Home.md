@@ -1,1 +1,3 @@
-Welcome to the DL-Classification-using-3D-Point-Clouds wiki!
+Welcome to the wiki!
+
+Here you will find more information about the various aspects of the project:
