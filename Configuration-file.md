@@ -22,7 +22,7 @@ This settings will affect:
 which means that, at each vertical step, there will be a maximum of 3600 points horizontally.
 
 2. The **Vertical_Step** parameter specifies the vertical resolution of the LiDAR which, in this case, is 0.5º. Determines the number of points detected vertically:
-   - **# Vertical Channels = (Vertical_FOV_Max - Vertical_FOV_Min)/Vertical_Step** = 54 steps
+   - **# Vertical Channels = (Vertical_FOV_Max - Vertical_FOV_Min)/Vertical_Step** = 64 steps
 
 which means that, at every horizontal step, there will be a maximum of 54 points vertically.
 
